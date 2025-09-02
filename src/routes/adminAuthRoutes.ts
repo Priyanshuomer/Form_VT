@@ -5,7 +5,7 @@ import { verifyAdmin } from "../Middleware/authAdmin";
 const router = Router();
 
 // Register admin
-router.post("/register", registerAdmin);
+// router.post("/register", registerAdmin);
 
 // Login admin
 router.post("/login", loginAdmin);
@@ -14,6 +14,6 @@ router.post("/login", loginAdmin);
 router.post("/logout", verifyAdmin, logoutAdmin);
 
 // Get admin profile (protected)
-router.get("/profile", verifyAdmin, getAdminProfile);
+// router.get("/profile", verifyAdmin, getAdminProfile);  // cross 
 
 export default router;
